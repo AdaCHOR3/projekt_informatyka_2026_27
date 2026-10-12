@@ -1,6 +1,6 @@
 #include <iostream>
 
 int main() {
-std::cout << "Hello, Git!";
+std::cout << "Welcome, AdaCHOR3!";
 return 0;
 }
