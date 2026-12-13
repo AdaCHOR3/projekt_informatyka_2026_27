@@ -11,6 +11,7 @@
                 "paletka.cpp",
                 "pilka.cpp",
                 "stone.cpp",
+                "game.cpp",
                 "-o",
                 "main.exe",
                 "-IC:/SFML-3.1.0/include",

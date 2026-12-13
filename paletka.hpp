@@ -11,7 +11,7 @@ class Paletka {
     sf::RectangleShape shape;
 
     public:
-    Paletka(float x, float y, float szerokosc, float wysokosc, float predkosc);
+    Paletka(float x = 320.f, float y = 440.f, float szerokosc = 100.f, float wysokosc = 20.f, float predkosc = 8.f);
     void moveLeft();
     void moveRight();
     void clampToBounds(float width);

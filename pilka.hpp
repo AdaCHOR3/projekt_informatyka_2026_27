@@ -12,7 +12,7 @@ class Pilka {
     sf::CircleShape shape;
 
     public:
-    Pilka(float x, float y, float vx, float vy, float radius); 
+    Pilka(float x = 320.f, float y = 260.f, float vx = 4.f, float vy = 3.f, float radius = 8.f); 
 
     
     void move();
