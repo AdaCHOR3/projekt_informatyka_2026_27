@@ -7,13 +7,7 @@
 const float WIDTH = 640.f;
 const float HEIGHT = 480.f;
 
-Game::Game() : m_window(), m_deltaClock(), m_paletka(), m_pilka(), m_bloki() {
-    m_window.create(
-        sf::VideoMode({static_cast<unsigned int>(WIDTH), static_cast<unsigned int>(HEIGHT)}),
-        "Arkanoid"
-    );
-    m_window.setFramerateLimit(48);
-
+Game::Game() : m_paletka(), m_pilka(), m_bloki() {
     const int ILOSC_KOLUMN = 6;
     const int ILOSC_WIERSZY = 7;
     const float ROZMIAR_BLOKU_Y = 25.f;
@@ -33,93 +27,90 @@ Game::Game() : m_window(), m_deltaClock(), m_paletka(), m_pilka(), m_bloki() {
     }
 }
 
-void Game::processEvents() {
-    while (const std::optional event = m_window.pollEvent()) {
-            if (event->is<sf::Event::Closed>()) {
-                m_window.close();
-            }
-        }
-}
-
 void Game::update(sf::Time dt) {
-    (void) dt;
-            if (sf::Keyboard::isKeyPressed(sf::Keyboard::Key::A) ||
-            sf::Keyboard::isKeyPressed(sf::Keyboard::Key::Left)) {
-            m_paletka.moveLeft();
-        }
-        if (sf::Keyboard::isKeyPressed(sf::Keyboard::Key::D) ||
-            sf::Keyboard::isKeyPressed(sf::Keyboard::Key::Right)) {
-            m_paletka.moveRight();
-        }
-        
+    (void)dt;
+
+    if (m_gameOver) {
+        return;
+    }
+
+    if (sf::Keyboard::isKeyPressed(sf::Keyboard::Key::A) ||
+        sf::Keyboard::isKeyPressed(sf::Keyboard::Key::Left)) {
+        m_paletka.moveLeft();
+    }
+    if (sf::Keyboard::isKeyPressed(sf::Keyboard::Key::D) ||
+        sf::Keyboard::isKeyPressed(sf::Keyboard::Key::Right)) {
+        m_paletka.moveRight();
+    }
+
     m_paletka.clampToBounds(WIDTH);
     m_pilka.move();
-    m_pilka.collideWalls(WIDTH, HEIGHT);     
+    m_pilka.collideWalls(WIDTH, HEIGHT);
     if (m_pilka.collidePaddle(m_paletka)) {
-            std::cout << "HIT PADDLE\n";
+        std::cout << "HIT PADDLE\n";
+    }
+
+    for (auto& blok : m_bloki) {
+        if (blok.isDestroyed()) {
+            continue;
         }
 
-        for (auto& blok : m_bloki) {
-            if (blok.isDestroyed()) {
-                continue;
+        sf::FloatRect bounds = blok.getGlobalBounds();
+        float najblizszyX = std::clamp(m_pilka.getX(), bounds.position.x, bounds.position.x + bounds.size.x);
+        float najblizszyY = std::clamp(m_pilka.getY(), bounds.position.y, bounds.position.y + bounds.size.y);
+
+        float dx = m_pilka.getX() - najblizszyX;
+        float dy = m_pilka.getY() - najblizszyY;
+
+        if ((dx * dx + dy * dy) <= (m_pilka.getRadius() * m_pilka.getRadius())) {
+            blok.trafienie();
+
+            float overlapLeft = (m_pilka.getX() + m_pilka.getRadius()) - bounds.position.x;
+            float overlapRight = (bounds.position.x + bounds.size.x) - (m_pilka.getX() - m_pilka.getRadius());
+            float overlapTop = (m_pilka.getY() + m_pilka.getRadius()) - bounds.position.y;
+            float overlapBottom = (bounds.position.y + bounds.size.y) - (m_pilka.getY() - m_pilka.getRadius());
+
+            float minOverlapX = std::min(overlapLeft, overlapRight);
+            float minOverlapY = std::min(overlapTop, overlapBottom);
+
+            if (minOverlapX < minOverlapY) {
+                m_pilka.bounceX();
+            } else {
+                m_pilka.bounceY();
             }
 
-            sf::FloatRect bounds = blok.getGlobalBounds();
-            float najblizszyX = std::clamp(m_pilka.getX(), bounds.position.x, bounds.position.x + bounds.size.x);
-            float najblizszyY = std::clamp(m_pilka.getY(), bounds.position.y, bounds.position.y + bounds.size.y);
-
-            float dx = m_pilka.getX() - najblizszyX;
-            float dy = m_pilka.getY() - najblizszyY;
-
-            if ((dx * dx + dy * dy) <= (m_pilka.getRadius() * m_pilka.getRadius())) {
-                blok.trafienie();
-
-                float overlapLeft = (m_pilka.getX() + m_pilka.getRadius()) - bounds.position.x;
-                float overlapRight = (bounds.position.x + bounds.size.x) - (m_pilka.getX() - m_pilka.getRadius());
-                float overlapTop = (m_pilka.getY() + m_pilka.getRadius()) - bounds.position.y;
-                float overlapBottom = (bounds.position.y + bounds.size.y) - (m_pilka.getY() - m_pilka.getRadius());
-
-                float minOverlapX = std::min(overlapLeft, overlapRight);
-                float minOverlapY = std::min(overlapTop, overlapBottom);
-
-                if (minOverlapX < minOverlapY) {
-                    m_pilka.bounceX();
-                } else {
-                    m_pilka.bounceY();
-                }
-
-                break;
-            }
+            break;
         }
+    }
 
-        m_bloki.erase(
-    std::remove_if(m_bloki.begin(), m_bloki.end(), [](const Stone& s) { return s.isDestroyed(); }),
-    m_bloki.end()
-    );
+    m_bloki.erase(
+        std::remove_if(m_bloki.begin(), m_bloki.end(), [](const Stone& s) { return s.isDestroyed(); }),
+        m_bloki.end());
+
+    if (m_bloki.empty()) {
+        std::cout << "WYGRANA!\n";
+        m_gameOver = true;
+    }
+
     if (m_pilka.getY() - m_pilka.getRadius() > HEIGHT) {
-            std::cout << "MISS! KONIEC GRY\n";
-            m_window.close();
-        }
-}
-
-void Game::render() {
-    m_window.clear(sf::Color(20, 20, 30));
-        m_paletka.draw(m_window);
-        m_pilka.draw(m_window);
-        for (const auto& blok : m_bloki) {
-            blok.draw(m_window);
-        }
-        m_window.display();
-    }
-
-
-void Game::run() {
-    
-        while (m_window.isOpen()) {
-            sf::Time dt = m_deltaClock.restart();
-            processEvents();
-            update(dt);
-            render();
+        std::cout << "MISS! KONIEC GRY\n";
+        m_gameOver = true;
     }
 }
 
+void Game::render(sf::RenderTarget& target) {
+    // bez clear() i display() - robi to main
+    m_paletka.draw(target);
+    m_pilka.draw(target);
+    for (const auto& blok : m_bloki) {
+        blok.draw(target);
+    }
+}
+
+bool Game::isGameOver() const {
+    return m_gameOver;
+}
+
+void Game::reset() {
+    *this = Game();
+}
