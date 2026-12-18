@@ -20,4 +20,5 @@ class Paletka {
     float getY() const;
     float getSzerokosc() const;
     float getWysokosc() const;
+    void setPosition(sf::Vector2f pos);
 };

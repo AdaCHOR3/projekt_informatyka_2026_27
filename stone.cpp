@@ -45,3 +45,7 @@ const std::array<sf::Color, 4> Stone::m_colorLUT = {
     sf::Color::Yellow,
     sf::Color::Blue
 };
+
+int Stone::getHP() const {
+    return m_punktyZycia;
+}

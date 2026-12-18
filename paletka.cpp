@@ -51,3 +51,9 @@ float Paletka::getSzerokosc() const {
 float Paletka::getWysokosc() const {
     return wysokosc;
 }
+
+void Paletka::setPosition(sf::Vector2f pos) {
+    x = pos.x;
+    y = pos.y;
+    shape.setPosition({x, y});
+}

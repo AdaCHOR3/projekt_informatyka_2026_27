@@ -26,4 +26,5 @@ class Pilka {
     float getVx() const;
     float getVy() const;
     float getRadius() const;
+    void setState(sf::Vector2f pos, sf::Vector2f vel);
 };

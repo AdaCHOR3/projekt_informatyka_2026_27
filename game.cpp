@@ -99,7 +99,6 @@ void Game::update(sf::Time dt) {
 }
 
 void Game::render(sf::RenderTarget& target) {
-    // bez clear() i display() - robi to main
     m_paletka.draw(target);
     m_pilka.draw(target);
     for (const auto& blok : m_bloki) {
@@ -113,4 +112,10 @@ bool Game::isGameOver() const {
 
 void Game::reset() {
     *this = Game();
+}
+
+GameState Game::saveState() const {
+    GameState s;
+    s.capture(m_paletka, m_pilka, m_bloki);
+    return s;
 }

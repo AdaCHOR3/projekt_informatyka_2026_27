@@ -13,6 +13,7 @@
                 "stone.cpp",
                 "game.cpp",
                 "menu.cpp",
+                "GameState.cpp",
                 "-o",
                 "main.exe",
                 "-IC:/SFML-3.1.0/include",

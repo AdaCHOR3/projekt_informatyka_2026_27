@@ -86,3 +86,11 @@ float Pilka::getVy() const {
 float Pilka::getRadius() const {
     return radius;
 }
+
+void Pilka::setState(sf::Vector2f pos, sf::Vector2f vel) {
+    x = pos.x;
+    y = pos.y;
+    vx = vel.x;
+    vy = vel.y;
+    shape.setPosition({x, y});
+}
