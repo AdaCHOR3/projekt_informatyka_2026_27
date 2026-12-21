@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/sfml-populate"
+		},
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/4e758fc284bf66b9d0b8d9a8136125b0/sfml-populate.rule"
+		},
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/ceafcb7e8d08ccd707e75935b5bbae2b/sfml-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/0d8520a2cf95270409046aff39d03bd1/sfml-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/0d8520a2cf95270409046aff39d03bd1/sfml-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/0d8520a2cf95270409046aff39d03bd1/sfml-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/0d8520a2cf95270409046aff39d03bd1/sfml-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/0d8520a2cf95270409046aff39d03bd1/sfml-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/0d8520a2cf95270409046aff39d03bd1/sfml-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/0d8520a2cf95270409046aff39d03bd1/sfml-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/sfml-subbuild/CMakeFiles/0d8520a2cf95270409046aff39d03bd1/sfml-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sfml-populate"
+		],
+		"name" : "sfml-populate"
+	}
+}

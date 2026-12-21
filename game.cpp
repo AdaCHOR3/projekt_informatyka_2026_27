@@ -17,6 +17,7 @@ Game::Game() : m_paletka(), m_pilka(), m_bloki() {
 
     m_bloki.reserve(ILOSC_KOLUMN * ILOSC_WIERSZY);
 
+    //stawianie bloków
     for (int y = 0; y < ILOSC_WIERSZY; ++y) {
         for (int x = 0; x < ILOSC_KOLUMN; ++x) {
             float posX = (ROZMIAR_BLOKU_X + PRZERWA) * static_cast<float>(x);
@@ -27,6 +28,7 @@ Game::Game() : m_paletka(), m_pilka(), m_bloki() {
     }
 }
 
+//ruszanie paletką
 void Game::update(sf::Time dt) {
     (void)dt;
 
@@ -50,11 +52,13 @@ void Game::update(sf::Time dt) {
         std::cout << "HIT PADDLE\n";
     }
 
+    //niszczenie bloku
     for (auto& blok : m_bloki) {
         if (blok.isDestroyed()) {
             continue;
         }
 
+        //wyznaczenie granic pola gry, odbijanie piłki, aby nie znalazła się za ekranem
         sf::FloatRect bounds = blok.getGlobalBounds();
         float najblizszyX = std::clamp(m_pilka.getX(), bounds.position.x, bounds.position.x + bounds.size.x);
         float najblizszyY = std::clamp(m_pilka.getY(), bounds.position.y, bounds.position.y + bounds.size.y);
@@ -82,16 +86,16 @@ void Game::update(sf::Time dt) {
             break;
         }
     }
-
+    //usunięcie z pamięci pojedynczego bloku
     m_bloki.erase(
         std::remove_if(m_bloki.begin(), m_bloki.end(), [](const Stone& s) { return s.isDestroyed(); }),
         m_bloki.end());
-
+    //wygrana
     if (m_bloki.empty()) {
         std::cout << "WYGRANA!\n";
         m_gameOver = true;
     }
-
+    //przegrana
     if (m_pilka.getY() - m_pilka.getRadius() > HEIGHT) {
         std::cout << "MISS! KONIEC GRY\n";
         m_gameOver = true;

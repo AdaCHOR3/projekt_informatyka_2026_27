@@ -19,6 +19,6 @@ class Menu{
     void moveDown();
     int getSelectedItem() const { return static_cast<int>(m_selected); }
     void draw(sf::RenderTarget& target) const;
-    static constexpr int MAX_LICZBA_POZIOMOW = 4;
+    static constexpr int MAX_LICZBA_POZIOMOW = 3;
 };
 #endif

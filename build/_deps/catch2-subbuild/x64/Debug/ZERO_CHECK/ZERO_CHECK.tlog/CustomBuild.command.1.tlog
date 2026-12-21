@@ -1,0 +1,10 @@
+^C:\USERS\GAWRO\PROJEKT_INFORMATYKA_2026_27\BUILD\_DEPS\CATCH2-SUBBUILD\CMAKEFILES\ECC7BD7D9B098958DA14A3699CE00F63\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/gawro/projekt_informatyka_2026_27/build/_deps/catch2-subbuild -BC:/Users/gawro/projekt_informatyka_2026_27/build/_deps/catch2-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/catch2-subbuild/catch2-populate.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

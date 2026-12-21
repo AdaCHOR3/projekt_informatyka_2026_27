@@ -1,0 +1,871 @@
+Start testing: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+----------------------------------------------------------
+1/39 Testing: Game: boczne trafienie odbija w osi X
+1/39 Test: Game: boczne trafienie odbija w osi X
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: boczne trafienie odbija w osi X" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: boczne trafienie odbija w osi X" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: boczne trafienie odbija w osi X"
+Randomness seeded to: 2409725275
+===============================================================================
+All tests passed (4 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Game: boczne trafienie odbija w osi X" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: boczne trafienie odbija w osi X" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/39 Testing: Game: klocek 1HP znika po trafieniu
+2/39 Test: Game: klocek 1HP znika po trafieniu
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: klocek 1HP znika po trafieniu" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: klocek 1HP znika po trafieniu" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: klocek 1HP znika po trafieniu"
+Randomness seeded to: 815337317
+===============================================================================
+All tests passed (2 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Game: klocek 1HP znika po trafieniu" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: klocek 1HP znika po trafieniu" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/39 Testing: Game: klocki mieszcza sie w szerokosci okna
+3/39 Test: Game: klocki mieszcza sie w szerokosci okna
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: klocki mieszcza sie w szerokosci okna" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: klocki mieszcza sie w szerokosci okna" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: klocki mieszcza sie w szerokosci okna"
+Randomness seeded to: 462649273
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+unit_tests.exe is a Catch2 v3.16.1 host application.
+Run with -? for options
+
+-------------------------------------------------------------------------------
+Game: klocki mieszcza sie w szerokosci okna
+-------------------------------------------------------------------------------
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(29)
+...............................................................................
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(33): FAILED:
+  CHECK( r.position.x >= 0.f )
+with expansion:
+  -2.0f >= 0.0f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(34): FAILED:
+  CHECK( r.position.x + r.size.x <= 640.f + 0.01f )
+with expansion:
+  642.0f <= 640.010009766f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(33): FAILED:
+  CHECK( r.position.x >= 0.f )
+with expansion:
+  -2.0f >= 0.0f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(34): FAILED:
+  CHECK( r.position.x + r.size.x <= 640.f + 0.01f )
+with expansion:
+  642.0f <= 640.010009766f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(33): FAILED:
+  CHECK( r.position.x >= 0.f )
+with expansion:
+  -2.0f >= 0.0f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(34): FAILED:
+  CHECK( r.position.x + r.size.x <= 640.f + 0.01f )
+with expansion:
+  642.0f <= 640.010009766f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(33): FAILED:
+  CHECK( r.position.x >= 0.f )
+with expansion:
+  -2.0f >= 0.0f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(34): FAILED:
+  CHECK( r.position.x + r.size.x <= 640.f + 0.01f )
+with expansion:
+  642.0f <= 640.010009766f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(33): FAILED:
+  CHECK( r.position.x >= 0.f )
+with expansion:
+  -2.0f >= 0.0f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(34): FAILED:
+  CHECK( r.position.x + r.size.x <= 640.f + 0.01f )
+with expansion:
+  642.0f <= 640.010009766f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(33): FAILED:
+  CHECK( r.position.x >= 0.f )
+with expansion:
+  -2.0f >= 0.0f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(34): FAILED:
+  CHECK( r.position.x + r.size.x <= 640.f + 0.01f )
+with expansion:
+  642.0f <= 640.010009766f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(33): FAILED:
+  CHECK( r.position.x >= 0.f )
+with expansion:
+  -2.0f >= 0.0f
+
+C:\Users\gawro\projekt_informatyka_2026_27\tests\test_game.cpp(34): FAILED:
+  CHECK( r.position.x + r.size.x <= 640.f + 0.01f )
+with expansion:
+  642.0f <= 640.010009766f
+
+===============================================================================
+test cases:  1 |  0 passed |  1 failed
+assertions: 84 | 70 passed | 14 failed
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Failed.
+"Game: klocki mieszcza sie w szerokosci okna" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: klocki mieszcza sie w szerokosci okna" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/39 Testing: Game: odbicie od paletki w petli gry
+4/39 Test: Game: odbicie od paletki w petli gry
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: odbicie od paletki w petli gry" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: odbicie od paletki w petli gry" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: odbicie od paletki w petli gry"
+Randomness seeded to: 2262164019
+HIT PADDLE
+===============================================================================
+All tests passed (2 assertions in 1 test case)
+
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"Game: odbicie od paletki w petli gry" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: odbicie od paletki w petli gry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/39 Testing: Game: odbicie od sciany w petli gry
+5/39 Test: Game: odbicie od sciany w petli gry
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: odbicie od sciany w petli gry" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: odbicie od sciany w petli gry" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: odbicie od sciany w petli gry"
+Randomness seeded to: 152108554
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Game: odbicie od sciany w petli gry" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: odbicie od sciany w petli gry" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/39 Testing: Game: po game over update nic nie zmienia
+6/39 Test: Game: po game over update nic nie zmienia
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: po game over update nic nie zmienia" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: po game over update nic nie zmienia" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: po game over update nic nie zmienia"
+Randomness seeded to: 2628210016
+MISS! KONIEC GRY
+===============================================================================
+All tests passed (2 assertions in 1 test case)
+
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"Game: po game over update nic nie zmienia" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: po game over update nic nie zmienia" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/39 Testing: Game: poczatkowy uklad klockow
+7/39 Test: Game: poczatkowy uklad klockow
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: poczatkowy uklad klockow" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: poczatkowy uklad klockow" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: poczatkowy uklad klockow"
+Randomness seeded to: 1314328943
+===============================================================================
+All tests passed (5 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Game: poczatkowy uklad klockow" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: poczatkowy uklad klockow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/39 Testing: Game: reset przywraca stan poczatkowy
+8/39 Test: Game: reset przywraca stan poczatkowy
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: reset przywraca stan poczatkowy" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: reset przywraca stan poczatkowy" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: reset przywraca stan poczatkowy"
+Randomness seeded to: 2725077492
+WYGRANA!
+MISS! KONIEC GRY
+===============================================================================
+All tests passed (6 assertions in 1 test case)
+
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"Game: reset przywraca stan poczatkowy" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: reset przywraca stan poczatkowy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/39 Testing: Game: saveState + apply odtwarzaja stan
+9/39 Test: Game: saveState + apply odtwarzaja stan
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: saveState + apply odtwarzaja stan" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: saveState + apply odtwarzaja stan" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: saveState + apply odtwarzaja stan"
+Randomness seeded to: 2738060679
+===============================================================================
+All tests passed (7 assertions in 1 test case)
+
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"Game: saveState + apply odtwarzaja stan" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: saveState + apply odtwarzaja stan" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/39 Testing: Game: spadniecie pilki konczy gre
+10/39 Test: Game: spadniecie pilki konczy gre
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: spadniecie pilki konczy gre" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: spadniecie pilki konczy gre" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: spadniecie pilki konczy gre"
+Randomness seeded to: 2847598600
+MISS! KONIEC GRY
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"Game: spadniecie pilki konczy gre" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: spadniecie pilki konczy gre" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/39 Testing: Game: trafienie klocka od dolu zmniejsza HP i odbija pilke
+11/39 Test: Game: trafienie klocka od dolu zmniejsza HP i odbija pilke
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: trafienie klocka od dolu zmniejsza HP i odbija pilke" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: trafienie klocka od dolu zmniejsza HP i odbija pilke" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: trafienie klocka od dolu zmniejsza HP i odbija pilke"
+Randomness seeded to: 4134540346
+===============================================================================
+All tests passed (4 assertions in 1 test case)
+
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"Game: trafienie klocka od dolu zmniejsza HP i odbija pilke" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: trafienie klocka od dolu zmniejsza HP i odbija pilke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/39 Testing: Game: zniszczenie wszystkich klockow = wygrana
+12/39 Test: Game: zniszczenie wszystkich klockow = wygrana
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: zniszczenie wszystkich klockow = wygrana" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: zniszczenie wszystkich klockow = wygrana" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: zniszczenie wszystkich klockow = wygrana"
+Randomness seeded to: 4171952589
+WYGRANA!
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Game: zniszczenie wszystkich klockow = wygrana" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: zniszczenie wszystkich klockow = wygrana" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/39 Testing: Game: zwykly krok przesuwa pilke
+13/39 Test: Game: zwykly krok przesuwa pilke
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Game: zwykly krok przesuwa pilke" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Game: zwykly krok przesuwa pilke" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Game: zwykly krok przesuwa pilke"
+Randomness seeded to: 2647794032
+===============================================================================
+All tests passed (3 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Game: zwykly krok przesuwa pilke" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Game: zwykly krok przesuwa pilke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/39 Testing: GameState: zapis i odczyt z pliku (round-trip)
+14/39 Test: GameState: zapis i odczyt z pliku (round-trip)
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "GameState: zapis i odczyt z pliku (round-trip)" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"GameState: zapis i odczyt z pliku (round-trip)" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "GameState: zapis i odczyt z pliku (round-trip)"
+Randomness seeded to: 1596055241
+===============================================================================
+All tests passed (18 assertions in 1 test case)
+
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"GameState: zapis i odczyt z pliku (round-trip)" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"GameState: zapis i odczyt z pliku (round-trip)" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/39 Testing: GameState: zapis pustej listy blokow
+15/39 Test: GameState: zapis pustej listy blokow
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "GameState: zapis pustej listy blokow" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"GameState: zapis pustej listy blokow" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "GameState: zapis pustej listy blokow"
+Randomness seeded to: 834843595
+===============================================================================
+All tests passed (3 assertions in 1 test case)
+
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"GameState: zapis pustej listy blokow" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"GameState: zapis pustej listy blokow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/39 Testing: GameState::apply odtwarza stan
+16/39 Test: GameState::apply odtwarza stan
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "GameState::apply odtwarza stan" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"GameState::apply odtwarza stan" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "GameState::apply odtwarza stan"
+Randomness seeded to: 3927932746
+===============================================================================
+All tests passed (12 assertions in 1 test case)
+
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"GameState::apply odtwarza stan" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"GameState::apply odtwarza stan" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/39 Testing: GameState::capture nadpisuje poprzednie bloki
+17/39 Test: GameState::capture nadpisuje poprzednie bloki
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "GameState::capture nadpisuje poprzednie bloki" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"GameState::capture nadpisuje poprzednie bloki" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "GameState::capture nadpisuje poprzednie bloki"
+Randomness seeded to: 2849463544
+===============================================================================
+All tests passed (2 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"GameState::capture nadpisuje poprzednie bloki" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"GameState::capture nadpisuje poprzednie bloki" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/39 Testing: GameState::capture zapisuje stan obiektow
+18/39 Test: GameState::capture zapisuje stan obiektow
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "GameState::capture zapisuje stan obiektow" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"GameState::capture zapisuje stan obiektow" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "GameState::capture zapisuje stan obiektow"
+Randomness seeded to: 3395711447
+===============================================================================
+All tests passed (11 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"GameState::capture zapisuje stan obiektow" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"GameState::capture zapisuje stan obiektow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/39 Testing: GameState::loadFromFile - bledne dane
+19/39 Test: GameState::loadFromFile - bledne dane
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "GameState::loadFromFile - bledne dane" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"GameState::loadFromFile - bledne dane" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "GameState::loadFromFile - bledne dane"
+Randomness seeded to: 1035205135
+===============================================================================
+All tests passed (10 assertions in 1 test case)
+
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"GameState::loadFromFile - bledne dane" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"GameState::loadFromFile - bledne dane" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/39 Testing: GameState::loadFromFile - nieudany odczyt nie psuje obecnego stanu
+20/39 Test: GameState::loadFromFile - nieudany odczyt nie psuje obecnego stanu
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "GameState::loadFromFile - nieudany odczyt nie psuje obecnego stanu" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"GameState::loadFromFile - nieudany odczyt nie psuje obecnego stanu" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "GameState::loadFromFile - nieudany odczyt nie psuje obecnego stanu"
+Randomness seeded to: 1911287986
+===============================================================================
+All tests passed (5 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"GameState::loadFromFile - nieudany odczyt nie psuje obecnego stanu" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"GameState::loadFromFile - nieudany odczyt nie psuje obecnego stanu" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/39 Testing: GameState::saveToFile - niemozliwa sciezka
+21/39 Test: GameState::saveToFile - niemozliwa sciezka
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "GameState::saveToFile - niemozliwa sciezka" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"GameState::saveToFile - niemozliwa sciezka" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "GameState::saveToFile - niemozliwa sciezka"
+Randomness seeded to: 1492971111
+===============================================================================
+All tests passed (1 assertion in 1 test case)
+
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"GameState::saveToFile - niemozliwa sciezka" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"GameState::saveToFile - niemozliwa sciezka" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/39 Testing: Paletka: clampToBounds
+22/39 Test: Paletka: clampToBounds
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Paletka: clampToBounds" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Paletka: clampToBounds" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Paletka: clampToBounds"
+Randomness seeded to: 590442041
+===============================================================================
+All tests passed (3 assertions in 1 test case)
+
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"Paletka: clampToBounds" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Paletka: clampToBounds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/39 Testing: Paletka: konstruktor z parametrami
+23/39 Test: Paletka: konstruktor z parametrami
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Paletka: konstruktor z parametrami" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Paletka: konstruktor z parametrami" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Paletka: konstruktor z parametrami"
+Randomness seeded to: 285579695
+===============================================================================
+All tests passed (5 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Paletka: konstruktor z parametrami" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Paletka: konstruktor z parametrami" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/39 Testing: Paletka: ruch w lewo i w prawo
+24/39 Test: Paletka: ruch w lewo i w prawo
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Paletka: ruch w lewo i w prawo" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Paletka: ruch w lewo i w prawo" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Paletka: ruch w lewo i w prawo"
+Randomness seeded to: 888874665
+===============================================================================
+All tests passed (3 assertions in 1 test case)
+
+<end of output>
+Test time =   0.11 sec
+----------------------------------------------------------
+Test Passed.
+"Paletka: ruch w lewo i w prawo" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Paletka: ruch w lewo i w prawo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/39 Testing: Paletka: setPosition
+25/39 Test: Paletka: setPosition
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Paletka: setPosition" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Paletka: setPosition" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Paletka: setPosition"
+Randomness seeded to: 1342009738
+===============================================================================
+All tests passed (2 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Paletka: setPosition" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Paletka: setPosition" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/39 Testing: Paletka: wartosci domyslne
+26/39 Test: Paletka: wartosci domyslne
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Paletka: wartosci domyslne" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Paletka: wartosci domyslne" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Paletka: wartosci domyslne"
+Randomness seeded to: 1421851916
+===============================================================================
+All tests passed (4 assertions in 1 test case)
+
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"Paletka: wartosci domyslne" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Paletka: wartosci domyslne" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/39 Testing: Paletka: wielokrotny ruch + clamp nie wychodzi poza ekran
+27/39 Test: Paletka: wielokrotny ruch + clamp nie wychodzi poza ekran
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Paletka: wielokrotny ruch + clamp nie wychodzi poza ekran" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Paletka: wielokrotny ruch + clamp nie wychodzi poza ekran" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Paletka: wielokrotny ruch + clamp nie wychodzi poza ekran"
+Randomness seeded to: 1230138979
+===============================================================================
+All tests passed (2 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Paletka: wielokrotny ruch + clamp nie wychodzi poza ekran" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Paletka: wielokrotny ruch + clamp nie wychodzi poza ekran" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/39 Testing: Pilka: bounceX / bounceY odwracaja skladowe
+28/39 Test: Pilka: bounceX / bounceY odwracaja skladowe
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Pilka: bounceX / bounceY odwracaja skladowe" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Pilka: bounceX / bounceY odwracaja skladowe" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Pilka: bounceX / bounceY odwracaja skladowe"
+Randomness seeded to: 4225814631
+===============================================================================
+All tests passed (5 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Pilka: bounceX / bounceY odwracaja skladowe" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Pilka: bounceX / bounceY odwracaja skladowe" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/39 Testing: Pilka: kolizja z paletka
+29/39 Test: Pilka: kolizja z paletka
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Pilka: kolizja z paletka" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Pilka: kolizja z paletka" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Pilka: kolizja z paletka"
+Randomness seeded to: 2600812055
+===============================================================================
+All tests passed (12 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Pilka: kolizja z paletka" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Pilka: kolizja z paletka" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/39 Testing: Pilka: kolizje ze scianami
+30/39 Test: Pilka: kolizje ze scianami
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Pilka: kolizje ze scianami" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Pilka: kolizje ze scianami" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Pilka: kolizje ze scianami"
+Randomness seeded to: 3103870339
+===============================================================================
+All tests passed (18 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Pilka: kolizje ze scianami" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Pilka: kolizje ze scianami" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/39 Testing: Pilka: move przesuwa o wektor predkosci
+31/39 Test: Pilka: move przesuwa o wektor predkosci
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Pilka: move przesuwa o wektor predkosci" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Pilka: move przesuwa o wektor predkosci" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Pilka: move przesuwa o wektor predkosci"
+Randomness seeded to: 307680527
+===============================================================================
+All tests passed (4 assertions in 1 test case)
+
+<end of output>
+Test time =   0.07 sec
+----------------------------------------------------------
+Test Passed.
+"Pilka: move przesuwa o wektor predkosci" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Pilka: move przesuwa o wektor predkosci" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/39 Testing: Pilka: setState
+32/39 Test: Pilka: setState
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Pilka: setState" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Pilka: setState" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Pilka: setState"
+Randomness seeded to: 1566252912
+===============================================================================
+All tests passed (4 assertions in 1 test case)
+
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"Pilka: setState" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Pilka: setState" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/39 Testing: Pilka: wartosci domyslne
+33/39 Test: Pilka: wartosci domyslne
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Pilka: wartosci domyslne" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Pilka: wartosci domyslne" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Pilka: wartosci domyslne"
+Randomness seeded to: 3692513282
+===============================================================================
+All tests passed (5 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Pilka: wartosci domyslne" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Pilka: wartosci domyslne" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/39 Testing: Stone: klocek 3-zyciowy wymaga trzech trafien
+34/39 Test: Stone: klocek 3-zyciowy wymaga trzech trafien
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Stone: klocek 3-zyciowy wymaga trzech trafien" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Stone: klocek 3-zyciowy wymaga trzech trafien" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Stone: klocek 3-zyciowy wymaga trzech trafien"
+Randomness seeded to: 2090660998
+===============================================================================
+All tests passed (2 assertions in 1 test case)
+
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"Stone: klocek 3-zyciowy wymaga trzech trafien" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Stone: klocek 3-zyciowy wymaga trzech trafien" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/39 Testing: Stone: kolor zalezy od punktow zycia
+35/39 Test: Stone: kolor zalezy od punktow zycia
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Stone: kolor zalezy od punktow zycia" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Stone: kolor zalezy od punktow zycia" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Stone: kolor zalezy od punktow zycia"
+Randomness seeded to: 433634694
+===============================================================================
+All tests passed (3 assertions in 1 test case)
+
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"Stone: kolor zalezy od punktow zycia" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Stone: kolor zalezy od punktow zycia" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/39 Testing: Stone: stan poczatkowy
+36/39 Test: Stone: stan poczatkowy
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Stone: stan poczatkowy" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Stone: stan poczatkowy" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Stone: stan poczatkowy"
+Randomness seeded to: 2746899447
+===============================================================================
+All tests passed (6 assertions in 1 test case)
+
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"Stone: stan poczatkowy" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Stone: stan poczatkowy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/39 Testing: Stone: trafienie zmniejsza HP i zmienia kolor
+37/39 Test: Stone: trafienie zmniejsza HP i zmienia kolor
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Stone: trafienie zmniejsza HP i zmienia kolor" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Stone: trafienie zmniejsza HP i zmienia kolor" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Stone: trafienie zmniejsza HP i zmienia kolor"
+Randomness seeded to: 1526733502
+===============================================================================
+All tests passed (6 assertions in 1 test case)
+
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"Stone: trafienie zmniejsza HP i zmienia kolor" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Stone: trafienie zmniejsza HP i zmienia kolor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/39 Testing: Stone: trafienie zniszczonego klocka nie zmienia HP
+38/39 Test: Stone: trafienie zniszczonego klocka nie zmienia HP
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Stone: trafienie zniszczonego klocka nie zmienia HP" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Stone: trafienie zniszczonego klocka nie zmienia HP" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Stone: trafienie zniszczonego klocka nie zmienia HP"
+Randomness seeded to: 689056936
+===============================================================================
+All tests passed (3 assertions in 1 test case)
+
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"Stone: trafienie zniszczonego klocka nie zmienia HP" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Stone: trafienie zniszczonego klocka nie zmienia HP" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/39 Testing: Stone: zniszczenie po wyzerowaniu HP
+39/39 Test: Stone: zniszczenie po wyzerowaniu HP
+Command: "C:/Users/gawro/projekt_informatyka_2026_27/build/Debug/unit_tests.exe" "Stone: zniszczenie po wyzerowaniu HP" "--order decl"
+Directory: C:/Users/gawro/projekt_informatyka_2026_27/build
+"Stone: zniszczenie po wyzerowaniu HP" start time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+Output:
+----------------------------------------------------------
+Filters: "Stone: zniszczenie po wyzerowaniu HP"
+Randomness seeded to: 2843144108
+===============================================================================
+All tests passed (3 assertions in 1 test case)
+
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"Stone: zniszczenie po wyzerowaniu HP" end time: Dec 21 14:24 Œrodkowoeuropejski czas stand.
+"Stone: zniszczenie po wyzerowaniu HP" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 21 14:24 Œrodkowoeuropejski czas stand.

@@ -1,0 +1,10 @@
+^C:\USERS\GAWRO\PROJEKT_INFORMATYKA_2026_27\BUILD\CMAKEFILES\833587F00F89E8D37777DE786A61C1D4\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/gawro/projekt_informatyka_2026_27 -BC:/Users/gawro/projekt_informatyka_2026_27/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/gawro/projekt_informatyka_2026_27/build/Arkanoid.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

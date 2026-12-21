@@ -1,0 +1,42 @@
+unit_tests_NOT_BUILT-b12d07c 0 0
+Game: boczne trafienie odbija w osi X 6 0.0139597
+Game: klocek 1HP znika po trafieniu 6 0.013987
+Game: klocki mieszcza sie w szerokosci okna 0 0
+Game: odbicie od paletki w petli gry 6 0.0153636
+Game: odbicie od sciany w petli gry 6 0.0129862
+Game: po game over update nic nie zmienia 6 0.0173323
+Game: poczatkowy uklad klockow 6 0.01322
+Game: reset przywraca stan poczatkowy 6 0.0143885
+Game: saveState + apply odtwarzaja stan 6 0.0124085
+Game: spadniecie pilki konczy gre 6 0.0117104
+Game: trafienie klocka od dolu zmniejsza HP i odbija pilke 6 0.0122582
+Game: zniszczenie wszystkich klockow = wygrana 6 0.0127677
+Game: zwykly krok przesuwa pilke 6 0.0125854
+GameState: zapis i odczyt z pliku (round-trip) 6 0.0144637
+GameState: zapis pustej listy blokow 6 0.0166906
+GameState::apply odtwarza stan 6 0.0151735
+GameState::capture nadpisuje poprzednie bloki 6 0.0138626
+GameState::capture zapisuje stan obiektow 6 0.0133184
+GameState::loadFromFile - bledne dane 6 0.0149947
+GameState::loadFromFile - nieudany odczyt nie psuje obecnego stanu 6 0.0125557
+GameState::saveToFile - niemozliwa sciezka 6 0.0122475
+Paletka: clampToBounds 6 0.0150823
+Paletka: konstruktor z parametrami 6 0.0131034
+Paletka: ruch w lewo i w prawo 6 0.01795
+Paletka: setPosition 6 0.0133358
+Paletka: wartosci domyslne 6 0.0118228
+Paletka: wielokrotny ruch + clamp nie wychodzi poza ekran 6 0.0128934
+Pilka: bounceX / bounceY odwracaja skladowe 6 0.0138524
+Pilka: kolizja z paletka 6 0.0136379
+Pilka: kolizje ze scianami 6 0.01261
+Pilka: move przesuwa o wektor predkosci 6 0.0120094
+Pilka: setState 6 0.0165267
+Pilka: wartosci domyslne 6 0.0125067
+Stone: klocek 3-zyciowy wymaga trzech trafien 6 0.0145898
+Stone: kolor zalezy od punktow zycia 6 0.0174907
+Stone: stan poczatkowy 6 0.0151627
+Stone: trafienie zmniejsza HP i zmienia kolor 6 0.0135408
+Stone: trafienie zniszczonego klocka nie zmienia HP 6 0.0170274
+Stone: zniszczenie po wyzerowaniu HP 6 0.0159613
+---
+Game: klocki mieszcza sie w szerokosci okna

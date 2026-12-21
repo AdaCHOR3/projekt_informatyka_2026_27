@@ -2,6 +2,7 @@
 #include <fstream>
 #include <utility>
 
+//ujęcie stanu gry - pozycji paletki, piłki, jej prędkości i stan bloków
 void GameState::capture(const Paletka& paddle, const Pilka& ball, const std::vector<Stone>& bricks) {
     paddlePosition = {paddle.getX(), paddle.getY()};
     ballPosition   = {ball.getX(),   ball.getY()};
@@ -15,6 +16,7 @@ void GameState::capture(const Paletka& paddle, const Pilka& ball, const std::vec
     }
 }
 
+//zapisywanie stanu gry do pliku
 bool GameState::saveToFile(const std::string& filename) {
     std::ofstream file(filename);
     if (!file.is_open()) return false;
@@ -31,6 +33,7 @@ bool GameState::saveToFile(const std::string& filename) {
     return true;
 }
 
+//odczytywanie stanu gry z pliku
 bool GameState::loadFromFile(const std::string& filename) {
     std::ifstream file(filename);
     if (!file.is_open()) {
@@ -69,6 +72,7 @@ bool GameState::loadFromFile(const std::string& filename) {
     return true;
 }
 
+//wczytywanie stanu gry
 void GameState::apply(Paletka& paddle, Pilka& ball, std::vector<Stone>& stones) const {
     paddle.setPosition(paddlePosition);
     ball.setState(ballPosition, ballVelocity);

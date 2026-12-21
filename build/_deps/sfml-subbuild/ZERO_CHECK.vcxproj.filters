@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\sfml-subbuild\CMakeFiles\4e758fc284bf66b9d0b8d9a8136125b0\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{331462D4-46DC-3FBD-AD14-5442D31E0CED}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

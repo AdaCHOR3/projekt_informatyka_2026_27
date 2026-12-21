@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\CMakeFiles\2aafee2eda1adcbc0c5c3dc13ffd0495\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1828C081-7757-38E9-A558-D966FE0B61F5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

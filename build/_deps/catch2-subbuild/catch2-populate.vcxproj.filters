@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\585b640e3a43de0c2cb3ad3265616daa\catch2-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\585b640e3a43de0c2cb3ad3265616daa\catch2-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\585b640e3a43de0c2cb3ad3265616daa\catch2-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\585b640e3a43de0c2cb3ad3265616daa\catch2-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\585b640e3a43de0c2cb3ad3265616daa\catch2-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\585b640e3a43de0c2cb3ad3265616daa\catch2-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\585b640e3a43de0c2cb3ad3265616daa\catch2-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\585b640e3a43de0c2cb3ad3265616daa\catch2-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\729ff3656ad3830ecd48cb664e1061de\catch2-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\ecc7bd7d9b098958da14a3699ce00f63\catch2-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\gawro\projekt_informatyka_2026_27\build\_deps\catch2-subbuild\CMakeFiles\catch2-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{8282D4EC-78A2-38D9-877D-028CAD0A68D4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

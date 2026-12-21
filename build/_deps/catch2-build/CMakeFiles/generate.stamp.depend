@@ -1,0 +1,7 @@
+# CMake generation dependency list for this directory.
+C:/Program Files/CMake/share/cmake-4.5/Modules/CMakeDependentOption.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/CMakePackageConfigHelpers.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/GNUInstallDirs.cmake
+C:/Program Files/CMake/share/cmake-4.5/Modules/WriteBasicConfigVersionFile.cmake
+C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/catch2-src/CMake/CatchConfigOptions.cmake
+C:/Users/gawro/projekt_informatyka_2026_27/build/_deps/catch2-src/CMakeLists.txt
